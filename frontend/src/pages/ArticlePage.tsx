@@ -12,6 +12,7 @@ export default function ArticlePage() {
           <input
             type="search"
             placeholder="Search by title or description"
+            className='px-4 py-2 border rounded-md'
           />
           <select>
             <option value="" selected>All categories</option>

@@ -2,7 +2,7 @@ import { NavLink } from 'react-router'
 
 export default function Nav() {
     return (
-        <nav className='flex items-center justify-between px-14 py-4 bg-black text-white'>
+        <nav className='fixed top-0 left-0 flex items-center justify-between px-14 py-4 bg-black text-white w-full'>
             <NavLink to={"/"} className="font-bold text-xl uppercase" >Logo</NavLink>
 
             <div className='flex gap-6 items-center'>
