@@ -1,12 +1,12 @@
 import { BrowserRouter, Routes, Route } from "react-router";
 import HomePage from "../pages/HomePage";
 import ArticlePage from "../pages/ArticlePage";
-import CategoryPage from "../pages/CategoryPage";
 import LoginPage from "../pages/auth/LoginPage";
 import RegisterPage from "../pages/auth/RegisterPage";
 import Nav from "../components/nav";
 import ForgotPasswordPage from "../pages/auth/ForgotPasswordPage";
 import Footer from "../components/footer";
+import CategoryPage from "../pages/category/CategoryPage";
 
 export default function AppRoutes() {
     return (
