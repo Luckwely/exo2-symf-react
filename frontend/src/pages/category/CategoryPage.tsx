@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import CategoryItem from "./components/categoryItem";
-import { getAllPostApi } from "../../lib/services/categories/getAllCategorieApi";
+import { getAllCategoryApi } from "../../lib/services/categories/getAllCategorieApi";
 import PageHeader from "../../components/pageHeader";
 import Pagination from "../../components/pagination";
 import type { Category } from "../../types/Category";
@@ -10,7 +10,7 @@ export default function CategoryPage() {
   const [isLoading, setIsLoading] = useState<boolean>(false);
 
   async function fetchAllCategories() {
-    const { categories } = await getAllPostApi();
+    const { categories } = await getAllCategoryApi();
     console.log(categories);
 
     setCategoryList(categories);

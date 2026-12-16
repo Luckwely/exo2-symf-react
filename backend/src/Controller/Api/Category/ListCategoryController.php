@@ -7,7 +7,6 @@ use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\Routing\Attribute\Route;
-
 final class ListCategoryController extends AbstractController
 {
     #[Route('/api/categories', name: 'categories.index', methods:['GET'])]
@@ -16,11 +15,11 @@ final class ListCategoryController extends AbstractController
         $search = (string) $request->query->get('search');
         $sort = (string) $request->query->get('sort');
 
-        $categories = $categoryService->findLatest($search, $sort);
+        $paginator = $categoryService->findLatest($search, $sort);
 
         return $this->json([
             'message' => 'Liste des categories',
-            'categories' => $categories
+            'categories' => $paginator
         ]);
     }
 }
