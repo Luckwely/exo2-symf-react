@@ -21,7 +21,7 @@ final class ListCategoryController extends AbstractController
         $pagination = $paginator->paginate(
             $query,
             $request->query->getInt('page', 1),
-            4
+            3
         );
 
         return $this->json([
